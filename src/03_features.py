@@ -13,7 +13,7 @@ X = pd.DataFrame({"load": load})
 
 # Calendar: known arbitrarily far ahead
 X["hour"] = load.index.hour
-X["dayofweek"] = load.index.dayofweek
+X["dayofweek"] = load.index.day_of_week
 X["month"] = load.index.month
 
 nl = holidays.country_holidays("NL", years=range(2014, 2021))
